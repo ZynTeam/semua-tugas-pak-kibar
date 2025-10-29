@@ -1,0 +1,26 @@
+.thailand {
+  width: 500px;
+  height: 300px;
+  border: 1px solid #aaa;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Setiap garis */
+.stripe {
+  flex: 1;
+}
+
+/* Warna-warna bendera */
+.red {
+  background-color: #d50000;
+}
+
+.white {
+  background-color: white;
+}
+
+.blue {
+  background-color: #2a2a9c;
+  flex: 2; /* Biru dua kali lebih tebal */
+}

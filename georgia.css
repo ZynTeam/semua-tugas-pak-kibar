@@ -1,0 +1,81 @@
+.georgia {
+  width: 600px;
+  height: 360px;
+  background: white;
+  border: 1px solid #aaa;
+  position: relative;
+}
+
+/* Salib besar tengah */
+.cross-vertical {
+  position: absolute;
+  width: 80px;
+  height: 100%;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  background: red;
+}
+
+.cross-horizontal {
+  position: absolute;
+  width: 100%;
+  height: 80px;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  background: red;
+}
+
+/* Salib kecil */
+.small-cross {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+}
+
+.small-cross::before,
+.small-cross::after {
+  content: "";
+  position: absolute;
+  background: red;
+}
+
+/* batang vertikal */
+.small-cross::before {
+  width: 14px;
+  height: 60px;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+}
+
+/* batang horizontal */
+.small-cross::after {
+  width: 60px;
+  height: 14px;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+/* Posisi 4 salib kecil */
+.top-left {
+  top: 40px;
+  left: 90px;
+}
+
+.top-right {
+  top: 40px;
+  right: 90px;
+}
+
+.bottom-left {
+  bottom: 40px;
+  left: 90px;
+}
+
+.bottom-right {
+  bottom: 40px;
+  right: 90px;
+}

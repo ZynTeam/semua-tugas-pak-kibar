@@ -1,0 +1,19 @@
+.japan {
+  width: 500px;
+  height: 300px;
+  background-color: white;
+  border: 1px solid #aaa;
+  position: relative;
+}
+
+/* Lingkaran merah di tengah */
+.sun {
+  width: 150px;
+  height: 150px;
+  background-color: #bc002d;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
